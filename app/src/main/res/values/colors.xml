@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="purple_500">#6200EE</color>
+    <color name="starColor">#FFD700</color>
+    <color name="starInactive">#D3D3D3</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="green_600">#34A853</color> <!-- Para botones de agregar -->
+    <color name="gris">#3151D5</color>
+    <color name="verde_guardar">#388E3C</color>
+    <color name="darker_gray">#A9A9A9</color>
+    <color name="rojo">#D32F2F</color>
+
+
+
+</resources>

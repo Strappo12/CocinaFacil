@@ -1,0 +1,9 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/eliminar"
+        android:title="Eliminar"
+        android:icon="@drawable/ic_basura_rojo"
+        android:iconTint="@color/rojo"
+        app:showAsAction="always" />
+</menu>

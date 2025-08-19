@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuPerfil"
+        android:title="Mi perfil"
+        android:icon="@drawable/ic_profile" />
+
+    <item
+        android:id="@+id/menuMisRecetas"
+        android:title="Mis recetas"
+        android:icon="@drawable/ic_mis_recetas" />
+
+    <item
+        android:id="@+id/menuFavoritos"
+        android:title="Favoritos"
+        android:icon="@drawable/ic_favorito_libro" />
+
+    <item
+        android:id="@+id/menuDescargadas"
+        android:title="Modo offline"
+        android:icon="@drawable/ic_descargar" />
+
+    <item
+        android:id="@+id/menuCerrarSesion"
+        android:title="Cerrar sesion"
+        android:icon="@android:drawable/ic_lock_power_off" />
+
+</menu>

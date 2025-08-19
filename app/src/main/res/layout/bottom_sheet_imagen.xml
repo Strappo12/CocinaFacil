@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@android:color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/opcionFoto"
+        android:text="Tomar foto"
+        android:drawableLeft="@android:drawable/ic_menu_camera"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/opcionGaleria"
+        android:text="Biblioteca de fotos"
+        android:drawableLeft="@android:drawable/ic_menu_gallery"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/opcionVideo"
+        android:text="Seleccionar video"
+        android:drawableLeft="@android:drawable/ic_media_play"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/opcionEliminar"
+        android:text="Eliminar la imagen"
+        android:textColor="#D32F2F"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:id="@+id/opcionCancelar"
+        android:text="Cancelar"
+        android:textColor="#388E3C"
+        android:padding="12dp"
+        android:textSize="16sp"
+        android:gravity="center"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</LinearLayout>

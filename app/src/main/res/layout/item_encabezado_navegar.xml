@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="16dp">
+
+    <!-- Fila título y perfil -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Navegar"
+            android:textStyle="bold"
+            android:textSize="24sp"/>
+
+    </LinearLayout>
+
+
+    <!-- Barra de búsqueda -->
+    <EditText
+        android:id="@+id/buscadorEditText"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:hint="Buscar recetas..."
+        android:drawableEnd="@drawable/ic_search"
+        android:inputType="text"
+        android:background="@drawable/categoria_background"
+        android:paddingStart="16dp"
+        android:paddingEnd="48dp"
+        android:layout_marginTop="12dp" />
+
+    <!-- Texto de categorías -->
+    <TextView
+        android:id="@+id/txtCategorias"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Categorías populares"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+    <!-- Botones de categoría -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="2"
+        android:layout_marginTop="12dp">
+
+        <TextView
+            android:id="@+id/btnComida"
+            style="@style/CategoriaButton"
+            android:text="Comida" />
+
+        <TextView
+            android:id="@+id/btnCena"
+            style="@style/CategoriaButton"
+            android:text="Cena" />
+
+        <TextView
+            android:id="@+id/btnDesayuno"
+            style="@style/CategoriaButton"
+            android:text="Desayuno" />
+
+        <TextView
+            android:id="@+id/btnPostre"
+            style="@style/CategoriaButton"
+            android:text="Postre" />
+    </GridLayout>
+
+</LinearLayout>

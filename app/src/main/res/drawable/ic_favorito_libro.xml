@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+
+    <!-- Fondo del marcador -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M96,0h320c17.67,0 32,14.33 32,32v448c0,12.78 -14.36,20.36 -24.89,12.91L256,368 104.89,492.91C94.36,500.36 80,492.78 80,480V32C80,14.33 94.33,0 112,0z"/>
+
+    <!-- Estrella blanca -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M256,112l30.91,62.64 69.09,10.05 -50,48.75 11.8,68.56L256,266.24l-61.8,32.76 11.8,-68.56 -50,-48.75 69.09,-10.05L256,112z"/>
+</vector>

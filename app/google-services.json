@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "227076305692",
+    "project_id": "cocinafacil-882c2",
+    "storage_bucket": "cocinafacil-882c2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227076305692:android:9f984d75fea96b33f5c0d9",
+        "android_client_info": {
+          "package_name": "com.example.cocinafacil"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "227076305692-f1st8jddui4isfg76ihiqk2mcjeutm0e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.cocinafacil",
+            "certificate_hash": "29e2c5a20dea28a724662fb9e2d2ff17836d9bfb"
+          }
+        },
+        {
+          "client_id": "227076305692-uemcrn87gttcrlr0alecjm7juj1ks7df.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS4ZpRnN31GXAb0DAwCigxb6K1JL2c_1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "227076305692-uemcrn87gttcrlr0alecjm7juj1ks7df.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

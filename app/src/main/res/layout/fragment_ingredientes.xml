@@ -1,0 +1,127 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <!-- Contenido con scroll -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/layoutContenido"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Barra superior -->
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingBottom="12dp">
+            </RelativeLayout>
+
+            <!-- Texto cuando no hay ingredientes -->
+            <TextView
+                android:id="@+id/textoVacioIngredientes"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Agrega los ingredientes necesarios para esta receta."
+                android:textColor="#888888"
+                android:textSize="16sp"
+                android:gravity="center"
+                android:layout_marginTop="16dp" />
+
+            <!-- Contenedor de tarjetas de ingredientes -->
+            <LinearLayout
+                android:id="@+id/contenedorIngredientes"
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp" />
+
+            <!-- Burbuja de nuevo ingrediente -->
+            <RelativeLayout
+                android:id="@+id/burbujaIngrediente"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:visibility="gone"
+                android:background="@android:color/white"
+                android:padding="16dp"
+                android:backgroundTint="#EDEDED"
+                android:elevation="4dp">
+
+                <TextView
+                    android:id="@+id/txtTituloIngrediente"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ingrediente"
+                    android:textStyle="bold"
+                    android:textSize="16sp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_alignParentTop="true"
+                    android:layout_marginBottom="16dp" />
+
+                <LinearLayout
+                    android:id="@+id/contenedorIngredienteLinea"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_below="@id/txtTituloIngrediente"
+                    android:layout_marginTop="12dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <ImageButton
+                        android:id="@+id/btnCerrarBurbujaIngrediente"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginEnd="8dp"
+                        android:background="@drawable/boton_gris_redondo"
+                        android:src="@drawable/ic_close"
+                        android:contentDescription="Cerrar" />
+
+                    <EditText
+                        android:id="@+id/edtNuevoIngrediente"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:hint="Escribe el ingrediente"
+                        android:textColor="#000000"
+                        android:background="@drawable/edittext_borde_negro"
+                        android:padding="12dp" />
+
+                    <ImageButton
+                        android:id="@+id/btnGuardarIngrediente"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        android:layout_marginStart="8dp"
+                        android:background="@drawable/boton_verde_redondo"
+                        android:src="@drawable/ic_check_white"
+                        android:contentDescription="Guardar" />
+                </LinearLayout>
+            </RelativeLayout>
+
+            <!-- Espaciador invisible para evitar que el FAB oculte el último ítem -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="100dp" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Botón flotante fuera del scroll -->
+    <ImageButton
+        android:id="@+id/btnAgregarIngrediente"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentEnd="true"
+        android:layout_margin="16dp"
+        android:background="@drawable/boton_verde_redondo"
+        android:src="@drawable/ic_add"
+        android:contentDescription="Agregar ingrediente"
+        android:elevation="8dp" />
+</RelativeLayout>

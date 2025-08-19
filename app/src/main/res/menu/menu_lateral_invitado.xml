@@ -1,0 +1,13 @@
+<!-- res/menu/menu_lateral_invitado.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/menuIniciarSesion"
+        android:title="Debes iniciar sesión para ver tu perfil"
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/item_ir_login"
+        android:title="Iniciar sesión"
+        android:icon="@drawable/ic_login" />
+</menu>

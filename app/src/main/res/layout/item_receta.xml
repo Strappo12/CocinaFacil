@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="#FAFAFA"
+    android:gravity="center_vertical">
+
+    <!-- Imagen de la receta -->
+    <ImageView
+        android:id="@+id/imgReceta"
+        android:layout_width="100dp"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:layout_marginEnd="8dp"
+        android:background="@android:color/darker_gray" />
+
+
+    <!-- Contenido de la tarjeta -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/txtNombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtCategoria"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Categoría"
+            android:textSize="14sp" />
+
+        <!-- Calificación como texto -->
+        <TextView
+            android:id="@+id/txtCalificacion"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textSize="14sp"
+            android:layout_marginTop="4dp"
+            android:textColor="@android:color/black" />
+    </LinearLayout>
+
+    <!-- Botón de opciones (⋮) -->
+    <ImageButton
+        android:id="@+id/btnOpciones"
+        android:layout_width="32dp"
+        android:layout_height="32dp"
+        android:layout_marginStart="8dp"
+        android:background="@android:color/transparent"
+        android:src="@drawable/ic_more_vert"
+        android:contentDescription="Opciones" />
+
+    <LinearLayout
+        android:id="@+id/barraEstado"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingTop="6dp"
+        android:paddingBottom="6dp"
+        android:paddingStart="12dp"
+        android:paddingEnd="12dp"
+        android:gravity="start"
+        android:visibility="gone">
+
+
+        <ImageView
+            android:id="@+id/iconoDescargado"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:src="@drawable/ic_descargar"
+            android:visibility="gone" />
+    </LinearLayout>
+
+</LinearLayout>

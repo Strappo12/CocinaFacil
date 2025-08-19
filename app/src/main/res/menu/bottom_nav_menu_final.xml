@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Opción izquierda: Sección Para ti -->
+    <item
+        android:id="@+id/nav_para_ti"
+        android:icon="@drawable/ic_home"
+        android:title="Para ti"
+        android:enabled="true"
+        android:visible="true" />
+
+    <!-- Centro: Dummy para espacio del botón flotante ➕ -->
+    <item
+        android:id="@+id/nav_dummy"
+        android:icon="@drawable/ic_transparent"
+        android:title=""
+        android:enabled="false"
+        android:visible="false" />
+
+    <!-- Opción derecha: Sección Navegar -->
+    <item
+        android:id="@+id/nav_navegar"
+        android:icon="@drawable/ic_search"
+        android:title="Navegar"
+        android:enabled="true"
+        android:visible="true" />
+
+</menu>
